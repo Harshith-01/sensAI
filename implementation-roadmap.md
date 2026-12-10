@@ -53,7 +53,7 @@ The review loop is complete only when you have seen:
 | Item             | State                                |
 | ---------------- | ------------------------------------ |
 | Product plan     | Drafted in `high-level-plan.md`      |
-| Application code | Phase 1.1 implemented and in review  |
+| Application code | Phase 1.2 implemented and in review  |
 | Repository       | Initialized with `origin` configured |
 | Project name     | Nihongo Path                         |
 | Current phase    | Phase 1 - core learning foundation   |
@@ -75,6 +75,6 @@ Each implementation phase has its own technology explanation, planned scope, acc
 
 ## Current approval queue
 
-1. Review Phase 1.1 in [the Phase 1 plan](./docs/implementation/phase-1-core-learning.md).
-2. Approve, approve with changes, or reject learner authentication and profile persistence.
-3. Phase 1.2 begins only after Phase 1.1 is explicitly approved.
+1. Review Phase 1.2 in [the Phase 1 plan](./docs/implementation/phase-1-core-learning.md).
+2. Approve, approve with changes, or reject licensed N5 content ingestion.
+3. Phase 1.3 begins only after Phase 1.2 is explicitly approved.

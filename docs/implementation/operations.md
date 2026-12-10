@@ -177,6 +177,8 @@ These root commands are part of the Phase 0 deliverable:
 | `pnpm test` | Run deterministic unit, component, and API tests |
 | `pnpm test:e2e` | Run approved browser and end-to-end tests |
 | `pnpm build` | Build every production application |
+| `pnpm data:import:n5:dry-run` | Validate the licensed N5 seed without connecting to MongoDB |
+| `pnpm data:import:n5` | Idempotently import or update the licensed N5 seed |
 
 Install Chromium once before the first browser smoke test:
 
@@ -221,8 +223,31 @@ The client sends credentials on API requests and redirects unauthenticated `/pro
 `/login`. This route guard is a user-experience measure only; the API session guard remains the
 security boundary.
 
-Phase 1.1 requires no additional local environment variables. Email verification, password reset, MFA,
-and OAuth remain deferred.
+Phase 1.1 requires no additional local environment variables. Email verification, password reset,
+MFA, and OAuth remain deferred.
+
+### N5 vocabulary import
+
+Phase 1.2 includes a fixed 75-item vocabulary seed under `apps\api\data`. It is derived from a pinned
+revision of `stephenmk/yomitan-jlpt-vocab` and is labelled `waller-unofficial`, because no official
+JLPT vocabulary list exists in that source. The data is CC BY-SA 4.0 and has separate attribution
+requirements in `apps\api\data\NOTICE.md`.
+
+Validate the data without changing a database:
+
+```powershell
+pnpm data:import:n5:dry-run
+```
+
+Import or update records after MongoDB is running:
+
+```powershell
+pnpm data:import:n5
+```
+
+The importer uses `sourceId` (`jmdict_seq`) as the stable unique key. Re-running the command updates the
+same 75 documents rather than creating another copy. Imported records are available to authenticated
+learners through `GET /learning/vocabulary`.
 
 ### Startup order and readiness
 

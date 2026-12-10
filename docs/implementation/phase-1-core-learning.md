@@ -4,7 +4,7 @@
 
 **Goal:** Deliver a real N5 study loop backed by persisted progress and an SRS review queue.
 
-**Status:** Phase 1.1 in review
+**Status:** Phase 1.2 in review
 
 ### Technology and logic
 
@@ -132,11 +132,28 @@ Email verification, password reset, MFA, and OAuth are intentionally deferred.
 
 #### 1.2 Licensed N5 content ingestion
 
-- select concrete licensed data sources;
-- document licence and redistribution constraints;
-- define source-to-domain transformations;
-- import a small, verifiable N5 vocabulary/kanji set;
-- provide repeatable idempotent import tooling.
+- [x] select a CC BY-SA-licensed N5 vocabulary source;
+- [x] document licence and redistribution constraints;
+- [x] define a pinned source-to-domain transformation;
+- [x] create a 75-item N5 vocabulary seed with stable IDs;
+- [x] provide repeatable idempotent import tooling;
+- [x] expose authenticated vocabulary reads with source attribution.
+
+The approved source is `stephenmk/yomitan-jlpt-vocab`, commit
+`b062d4e38c4bdd0950ae1d4ec55f04b176182e03`, which republishes Waller/Tanos N5-list data. The importer
+sorts unique `jmdict_seq` values and selects 75 evenly spaced records. Source fields are preserved, and
+the unofficial level basis is stored as `waller-unofficial`.
+
+The seed is kept separate from application code under `apps/api/data` with a dedicated notice. The
+API returns attribution metadata with vocabulary results so future content screens can display the
+required credits.
+
+Commands:
+
+```powershell
+pnpm data:import:n5:dry-run
+pnpm data:import:n5
+```
 
 #### 1.3 Learning roadmap
 
@@ -181,6 +198,20 @@ Validated on 2026-12-10:
 
 Known limitation: authentication tests use deterministic API providers and do not yet exercise a live
 MongoDB database. The next slice remains blocked on approval of Phase 1.1.
+
+### Phase 1.2 review status
+
+Validated on 2026-12-10:
+
+- `pnpm format:check`
+- `pnpm lint`
+- `pnpm typecheck`
+- `pnpm test`
+- `pnpm data:import:n5:dry-run`
+
+Known limitation: the live two-run MongoDB count check could not run because Docker Desktop was not
+available during validation. Idempotence is implemented with a unique `sourceId` and `updateOne`
+upsert, and the importer tests verify all 75 stable records are submitted in deterministic order.
 
 ### Out of scope for Phase 1
 

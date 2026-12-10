@@ -29,6 +29,17 @@ Phase 1.1 adds learner registration, sign-in, sign-out, and profile settings. Ac
 MongoDB-backed opaque sessions; no external authentication provider or extra environment variable is
 required for local development.
 
+Phase 1.2 adds a licensed, deterministic 75-item N5 vocabulary seed. Validate it without MongoDB or
+import it into the configured database:
+
+```powershell
+pnpm data:import:n5:dry-run
+pnpm data:import:n5
+```
+
+The import is safe to rerun. Source attribution and licence details are documented in
+`apps\api\data\NOTICE.md`.
+
 ## Development commands
 
 ```powershell
