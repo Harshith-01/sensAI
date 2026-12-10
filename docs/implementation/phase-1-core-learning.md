@@ -4,7 +4,7 @@
 
 **Goal:** Deliver a real N5 study loop backed by persisted progress and an SRS review queue.
 
-**Status:** Not started
+**Status:** Phase 1.1 in review
 
 ### Technology and logic
 
@@ -23,7 +23,10 @@ browser session/token
   -> database query remains scoped to that user
 ```
 
-The exact authentication mechanism is still a Phase 1 decision.
+Phase 1.1 uses local email/password accounts with MongoDB-backed opaque sessions. Passwords are
+stored as salted scrypt hashes. The API stores only a SHA-256 hash of each random session token and
+expires sessions after seven days. Browser requests receive the token through an `HttpOnly`,
+`SameSite=Lax` cookie; production mode additionally requires `Secure`.
 
 #### MongoDB document models
 
@@ -110,11 +113,22 @@ Tests for this phase require isolated test data. They must not use the user's no
 
 #### 1.1 Authentication and learner profile
 
-- choose email/password or OAuth;
-- implement session and user identity boundaries;
-- store JLPT target/current level and learning preferences;
-- add protected frontend routes;
-- test login, logout, session expiry, and profile settings.
+- [x] choose local email/password authentication;
+- [x] implement MongoDB-backed session and user identity boundaries;
+- [x] store JLPT target level and daily-goal preferences;
+- [x] add a protected profile route;
+- [x] test password hashing, contracts, session cookies, authorization, and profile submission.
+
+Implementation interfaces:
+
+- `POST /auth/register`
+- `POST /auth/login`
+- `POST /auth/logout`
+- `GET /auth/session`
+- `GET /learners/me`
+- `PATCH /learners/me`
+
+Email verification, password reset, MFA, and OAuth are intentionally deferred.
 
 #### 1.2 Licensed N5 content ingestion
 
@@ -154,6 +168,19 @@ Tests for this phase require isolated test data. They must not use the user's no
 - the API persists the resulting SRS schedule;
 - refresh and a new session preserve progress;
 - tests cover SM-2 edge cases and authorization boundaries.
+
+### Phase 1.1 review status
+
+Validated on 2026-12-10:
+
+- `pnpm format:check`
+- `pnpm lint`
+- `pnpm typecheck`
+- `pnpm test`
+- `pnpm build`
+
+Known limitation: authentication tests use deterministic API providers and do not yet exercise a live
+MongoDB database. The next slice remains blocked on approval of Phase 1.1.
 
 ### Out of scope for Phase 1
 

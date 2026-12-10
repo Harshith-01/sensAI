@@ -25,6 +25,10 @@ The client runs at <http://localhost:5173>, the API at <http://localhost:3001>, 
 <http://localhost:3001/docs>. The readiness response is available at
 <http://localhost:3001/health>.
 
+Phase 1.1 adds learner registration, sign-in, sign-out, and profile settings. Accounts use
+MongoDB-backed opaque sessions; no external authentication provider or extra environment variable is
+required for local development.
+
 ## Development commands
 
 ```powershell

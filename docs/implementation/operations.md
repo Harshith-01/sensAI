@@ -2,8 +2,9 @@
 
 ## How the project will be run
 
-> **Current status:** Phase 0 is implemented and in review. The commands below are verified on
-> Windows with Node 22.23.2 and pnpm 12.28.0. Phase 1 must wait for Phase 0 approval.
+> **Current status:** Phase 0 is complete. Phase 1.1 (learner authentication and profile) is
+> implemented and in review. The commands below are verified on Windows with Node 22.23.2 and pnpm
+> 12.28.0.
 
 ### Prerequisites
 
@@ -67,7 +68,7 @@ Planned examples by phase:
 | `CLIENT_ORIGIN` | Phase 0 | No | Origin allowed by CORS |
 | `MONGODB_URI` | Phase 0/1 | Yes in hosted use | MongoDB connection string |
 | `MONGODB_DATABASE` | Phase 0/1 | No | Database name |
-| `AUTH_*` | Phase 1 | Usually yes | Authentication provider/session values |
+| `NODE_ENV=production` | Phase 1 | No | Enables the `Secure` attribute on session cookies |
 | `LLM_PROVIDER` | Phase 2 | No | Selected provider adapter |
 | `LLM_MODEL` | Phase 2 | No | Selected chat model |
 | `LLM_API_KEY` | Phase 2 | Yes | Provider credential |
@@ -124,7 +125,7 @@ Vite variables beginning with `VITE_` are also bundled into public browser code.
 
 ### First-time setup
 
-The intended Phase 0 first-run procedure is:
+The first-run procedure is:
 
 1. Install the pinned Node.js version.
 2. Install/enable the pinned pnpm version.
@@ -183,7 +184,8 @@ Install Chromium once before the first browser smoke test:
 pnpm --filter @sensai/client exec playwright install chromium
 ```
 
-The exact implementation of each script is verified in Phase 0. Root scripts are preferred because they give one documented and repeatable entry point.
+The scripts are verified. Root scripts are preferred because they give one documented and repeatable
+entry point.
 
 ### Planned local ports and URLs
 
@@ -197,6 +199,30 @@ Exact ports can change if conflicts are found, but the planned defaults are:
 | MongoDB | Local connection only, commonly `localhost:27017` |
 
 The client calls the API through `app-config.json`. The API allows only the configured `CLIENT_ORIGIN` during local development. Ports and origins must be kept in configuration rather than hard-coded repeatedly.
+
+### Learner accounts and sessions
+
+Phase 1.1 introduces these credentialed endpoints:
+
+| Method | Path | Purpose |
+|---|---|---|
+| `POST` | `/auth/register` | Create an email/password learner account and session |
+| `POST` | `/auth/login` | Validate credentials and create a session |
+| `POST` | `/auth/logout` | Revoke the current session |
+| `GET` | `/auth/session` | Restore the current learner session |
+| `GET` | `/learners/me` | Read the authenticated learner profile |
+| `PATCH` | `/learners/me` | Update display name, target level, and daily goal |
+
+Passwords are stored as salted scrypt hashes. Session tokens are random, opaque values; only their
+SHA-256 hash is stored in MongoDB, and sessions expire after seven days. The browser receives the
+token in an `HttpOnly`, `SameSite=Lax` cookie. Production mode also marks the cookie `Secure`.
+
+The client sends credentials on API requests and redirects unauthenticated `/profile` navigation to
+`/login`. This route guard is a user-experience measure only; the API session guard remains the
+security boundary.
+
+Phase 1.1 requires no additional local environment variables. Email verification, password reset, MFA,
+and OAuth remain deferred.
 
 ### Startup order and readiness
 

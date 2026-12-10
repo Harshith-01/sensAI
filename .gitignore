@@ -6,6 +6,7 @@ playwright-report/
 test-results/
 .vite/
 .turbo/
+*.tsbuildinfo
 
 .env
 .env.*
