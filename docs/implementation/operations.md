@@ -2,7 +2,8 @@
 
 ## How the project will be run
 
-> **Current status:** The application has not been bootstrapped, so the files and commands below are the intended operating model, not commands that currently exist. Phase 0 must create and verify them before this document is changed from "planned" to "available."
+> **Current status:** Phase 0 is implemented and in review. The commands below are verified on
+> Windows with Node 22.23.2 and pnpm 12.28.0. Phase 1 must wait for Phase 0 approval.
 
 ### Prerequisites
 
@@ -10,9 +11,9 @@ Development will require:
 
 | Tool | Planned purpose | Notes |
 |---|---|---|
-| Node.js | Runs Vite, NestJS, tests, and workspace tooling | A major version will be selected during Phase 0 |
-| pnpm | Installs packages and runs workspace scripts | The exact version will be pinned |
-| Git | Tracks source changes | Initialization is an open Phase 0 decision |
+| Node.js | Runs Vite, NestJS, tests, and workspace tooling | Node 22; pinned in `.node-version` |
+| pnpm | Installs packages and runs workspace scripts | 12.28.0; pinned in `package.json` |
+| Git | Tracks source changes | Repository initialized with `origin` configured |
 | Docker Desktop or a local MongoDB installation | Runs MongoDB for development | Docker Compose is the proposed default |
 | A text editor/IDE | Edits the project | VS Code is suitable but not required |
 
@@ -84,7 +85,11 @@ Private configuration setup:
 4. Never put a private value in Vite variables.
 5. Never print secrets in logs.
 
-The exact copy command will be documented during Phase 0 after the environment file location is finalized.
+For local development, copy the example with:
+
+```powershell
+Copy-Item apps\api\.env.example apps\api\.env
+```
 
 #### 2. Public client configuration
 
@@ -130,7 +135,11 @@ The intended Phase 0 first-run procedure is:
    pnpm install
    ```
 
-5. Create local private configuration from the provided examples.
+5. Create local private configuration from the provided examples:
+
+   ```powershell
+   Copy-Item apps\api\.env.example apps\api\.env
+   ```
 6. Start MongoDB:
 
    ```powershell
@@ -167,6 +176,12 @@ These root commands are part of the Phase 0 deliverable:
 | `pnpm test` | Run deterministic unit, component, and API tests |
 | `pnpm test:e2e` | Run approved browser and end-to-end tests |
 | `pnpm build` | Build every production application |
+
+Install Chromium once before the first browser smoke test:
+
+```powershell
+pnpm --filter @sensai/client exec playwright install chromium
+```
 
 The exact implementation of each script is verified in Phase 0. Root scripts are preferred because they give one documented and repeatable entry point.
 

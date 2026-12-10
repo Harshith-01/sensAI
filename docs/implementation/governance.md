@@ -69,15 +69,16 @@ Use this section for choices that materially change the implementation.
 | Date | Decision | Rationale | Status |
 |---|---|---|---|
 | 2026-12-08 | Work will proceed phase by phase with review gates | Keeps you in the planning, implementation, and verification loop | Accepted |
+| 2026-12-09 | Use Git, Node 22, pnpm 12.28.0, Docker Compose MongoDB, Radix, and a roadmap shell | Matches the local toolchain and Phase 0 approval responses | Accepted |
 
 ## Questions and deferred decisions
 
 | Topic | Question or decision | Phase needed | Owner | Status |
 |---|---|---|---|---|
-| Repository | Initialize Git now? | 0 | You | Open |
-| MongoDB | Use Docker Compose for local development? | 0 | You | Open |
-| UI primitives | Radix or Base UI for shadcn/ui? | 0 | You | Open |
-| Node.js | Select baseline major version | 0 | You | Open |
+| Repository | Initialize Git now? | 0 | You | Accepted |
+| MongoDB | Use Docker Compose for local development? | 0 | You | Accepted |
+| UI primitives | Radix or Base UI for shadcn/ui? | 0 | You | Accepted |
+| Node.js | Select baseline major version | 0 | You | Accepted |
 | Authentication | Email/password or OAuth? | 1 | You | Open |
 | Search | Which keyword search engine starts Phase 2? | 2 | You | Open |
 | LLM | Which provider/model should be used? | 2 | You | Open |

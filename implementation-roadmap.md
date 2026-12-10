@@ -38,26 +38,26 @@ The review loop is complete only when you have seen:
 
 ## Status legend
 
-| Status | Meaning |
-|---|---|
-| Not started | No implementation has begun |
-| Awaiting approval | A plan is ready for your decision |
-| Approved | You approved the slice, but work has not started |
-| In progress | Implementation is underway |
-| In review | Implementation and validation are ready for inspection |
-| Complete | You reviewed and accepted the phase |
-| Blocked | A required decision or external dependency is missing |
+| Status            | Meaning                                                |
+| ----------------- | ------------------------------------------------------ |
+| Not started       | No implementation has begun                            |
+| Awaiting approval | A plan is ready for your decision                      |
+| Approved          | You approved the slice, but work has not started       |
+| In progress       | Implementation is underway                             |
+| In review         | Implementation and validation are ready for inspection |
+| Complete          | You reviewed and accepted the phase                    |
+| Blocked           | A required decision or external dependency is missing  |
 
 ## Current project state
 
-| Item | State |
-|---|---|
-| Product plan | Drafted in `high-level-plan.md` |
-| Application code | Not started |
-| Repository | No Git repository is currently initialized |
-| Project name | Nihongo Path |
-| Current phase | Phase 0 - architecture and bootstrap |
-| Current status | Awaiting approval |
+| Item             | State                                    |
+| ---------------- | ---------------------------------------- |
+| Product plan     | Drafted in `high-level-plan.md`          |
+| Application code | Phase 0 implemented and ready for review |
+| Repository       | Initialized with `origin` configured     |
+| Project name     | Nihongo Path                             |
+| Current phase    | Phase 0 - architecture and bootstrap     |
+| Current status   | In review                                |
 
 ## Implementation documents
 
@@ -75,6 +75,7 @@ Each implementation phase has its own technology explanation, planned scope, acc
 
 ## Current approval queue
 
-1. Review and approve the open questions in [Phase 0](./docs/implementation/phase-0-foundations.md#phase-0-approval-questions).
-2. Edit [operations and local setup](./docs/implementation/operations.md) if the proposed defaults do not match how you want the project to run.
-3. After approval, implementation begins with one explicitly approved Phase 0 slice at a time.
+1. Review the implemented [Phase 0 foundation](./docs/implementation/phase-0-foundations.md) and its
+   [review summary](./docs/implementation/phase-0-review.md).
+2. Approve, approve with changes, or reject the Phase 0 review.
+3. Phase 1 begins only after Phase 0 is explicitly approved.

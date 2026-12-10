@@ -4,7 +4,7 @@
 
 **Goal:** Create a clean, testable foundation without implementing the learning or AI product yet.
 
-**Status:** Awaiting approval
+**Status:** In review
 
 ### Technology and logic
 
@@ -324,12 +324,12 @@ Phase 0 is complete only when:
 
 Before implementation, decide:
 
-1. Should the repository be initialized as a Git repository now?
-2. Should local MongoDB run through Docker Compose?
-3. Should shadcn/ui use Radix or Base UI as its primitive layer?
-4. Should the initial route be a simple welcome shell or a nonfunctional roadmap skeleton?
-5. Which Node.js major version should be the project baseline?
-6. Which package versions should be used for the initial lockfile?
+1. Repository initialization: **accepted; Git is initialized.**
+2. Local MongoDB: **accepted; Docker Compose.**
+3. shadcn/ui primitive layer: **accepted; Radix.**
+4. Initial route: **accepted; nonfunctional roadmap skeleton.**
+5. Node.js baseline: **accepted; Node 22.**
+6. Initial package versions: **accepted; current stable versions with exact lockfile resolution.**
 
 The assistant should ask these as a structured review if the answers cannot be inferred from the local environment.
 
@@ -338,5 +338,6 @@ The assistant should ask these as a structured review if the answers cannot be i
 | Date | Status | Notes |
 |---|---|---|
 | 2026-12-08 | Awaiting approval | Roadmap documented; implementation has not started. |
+| 2026-12-09 | In review | Approved decisions implemented and verified. |
 
 ---
