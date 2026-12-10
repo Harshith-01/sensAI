@@ -72,6 +72,24 @@ export const authSessionResponseSchema = z.object({
 
 export type AuthSessionResponse = z.infer<typeof authSessionResponseSchema>;
 
+export const vocabularyItemSchema = z.object({
+  id: z.string().min(1),
+  sourceId: z.string().min(1),
+  level: jlptLevelSchema,
+  kana: z.string().min(1),
+  kanji: z.string().min(1).nullable(),
+  meaning: z.string().min(1),
+});
+
+export type VocabularyItem = z.infer<typeof vocabularyItemSchema>;
+
+export const vocabularyListResponseSchema = z.object({
+  items: z.array(vocabularyItemSchema),
+  total: z.number().int().nonnegative(),
+});
+
+export type VocabularyListResponse = z.infer<typeof vocabularyListResponseSchema>;
+
 export function parseAppConfig(value: unknown): AppConfig {
   return appConfigSchema.parse(value);
 }

@@ -1,0 +1,539 @@
+﻿{
+  "source": {
+    "name": "Waller JLPT list via stephenmk/yomitan-jlpt-vocab",
+    "url": "https://github.com/stephenmk/yomitan-jlpt-vocab/blob/b062d4e38c4bdd0950ae1d4ec55f04b176182e03/original_data/n5.csv",
+    "commit": "b062d4e38c4bdd0950ae1d4ec55f04b176182e03",
+    "licence": "CC BY-SA 4.0",
+    "jlptLabelBasis": "waller-unofficial",
+    "selectedItems": 75,
+    "selection": "evenly-spaced-unique-jmdict-sequence",
+    "retrievedAt": "2026-12-10"
+  },
+  "items": [
+    {
+      "sourceId": "1000320",
+      "kana": "あそこ",
+      "kanji": null,
+      "meaning": "over there",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1002320",
+      "kana": "おじいさん",
+      "kanji": null,
+      "meaning": "grandfather, male senior citizen",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1005900",
+      "kana": "じゃあ",
+      "kanji": null,
+      "meaning": "well then…",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1008630",
+      "kana": "とても",
+      "kanji": null,
+      "meaning": "very",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1013190",
+      "kana": "より",
+      "kanji": null,
+      "meaning": "Used for comparison.",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1042650",
+      "kana": "キロメートル",
+      "kanji": null,
+      "meaning": "Kilometer",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1067470",
+      "kana": "スカート",
+      "kanji": null,
+      "meaning": "Skirt",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1078750",
+      "kana": "テープ",
+      "kanji": null,
+      "meaning": "tape",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1092820",
+      "kana": "ネクタイ",
+      "kanji": null,
+      "meaning": "tie,necktie",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1115150",
+      "kana": "プール",
+      "kanji": null,
+      "meaning": "swimming pool",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1132570",
+      "kana": "メートル",
+      "kanji": null,
+      "meaning": "metre",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1153670",
+      "kana": "やすい",
+      "kanji": "安い",
+      "meaning": "cheap",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1160820",
+      "kana": "ひとつ",
+      "kanji": "一つ",
+      "meaning": "one",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1173720",
+      "kana": "えいが",
+      "kanji": "映画",
+      "meaning": "movie",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1180470",
+      "kana": "おす",
+      "kanji": "押す",
+      "meaning": "to push, to stamp something",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1188760",
+      "kana": "いつ",
+      "kanji": "何時",
+      "meaning": "when",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1192280",
+      "kana": "かてい",
+      "kanji": "家庭",
+      "meaning": "Household",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1201190",
+      "kana": "うみ",
+      "kanji": "海",
+      "meaning": "sea",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1203620",
+      "kana": "がいこく",
+      "kanji": "外国",
+      "meaning": "foreign country",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1208910",
+      "kana": "かばん",
+      "kanji": "鞄",
+      "meaning": "bag, basket",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1223615",
+      "kana": "あなた",
+      "kanji": "貴方",
+      "meaning": "you",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1236070",
+      "kana": "つよい",
+      "kanji": "強い",
+      "meaning": "powerful",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1243320",
+      "kana": "きんようび",
+      "kanji": "金曜日",
+      "meaning": "Friday",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1252330",
+      "kana": "けいかん",
+      "kanji": "警官",
+      "meaning": "policeman",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1259210",
+      "kana": "みせる",
+      "kanji": "見せる",
+      "meaning": "to show",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1268060",
+      "kana": "ご",
+      "kanji": "五",
+      "meaning": "Five",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1273270",
+      "kana": "こうえん",
+      "kanji": "公園",
+      "meaning": "Park",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1287410",
+      "kana": "くろ",
+      "kanji": "黒",
+      "meaning": "Black",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1291330",
+      "kana": "さす",
+      "kanji": "差す",
+      "meaning": "to stretch out hands, to raise an umbrella",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1298790",
+      "kana": "とる",
+      "kanji": "撮る",
+      "meaning": "to take a photo or record a film",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1305990",
+      "kana": "つかう",
+      "kanji": "使う",
+      "meaning": "to use",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1311530",
+      "kana": "かみ",
+      "kanji": "紙",
+      "meaning": "paper",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1318400",
+      "kana": "じどうしゃ",
+      "kanji": "自動車",
+      "meaning": "Automobile",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1324300",
+      "kana": "わかい",
+      "kanji": "若い",
+      "meaning": "young",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1334040",
+      "kana": "すむ",
+      "kanji": "住む",
+      "meaning": "to live in",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1341000",
+      "kana": "はる",
+      "kanji": "春",
+      "meaning": "spring",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1348870",
+      "kana": "すこし",
+      "kanji": "少し",
+      "meaning": "Few",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1357600",
+      "kana": "いろ",
+      "kanji": "色",
+      "meaning": "colour",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1370760",
+      "kana": "ふく",
+      "kanji": "吹く",
+      "meaning": "to blow",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1380840",
+      "kana": "にし",
+      "kanji": "西",
+      "meaning": "west",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1386500",
+      "kana": "ゆき",
+      "kanji": "雪",
+      "meaning": "snow",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1392580",
+      "kana": "まえ",
+      "kanji": "前",
+      "meaning": "before",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1406820",
+      "kana": "むら",
+      "kanji": "村",
+      "meaning": "village",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1413240",
+      "kana": "だいがく",
+      "kanji": "大学",
+      "meaning": "university",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1416400",
+      "kana": "ぬぐ",
+      "kanji": "脱ぐ",
+      "meaning": "to take off clothes",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1420900",
+      "kana": "ちかてつ",
+      "kanji": "地下鉄",
+      "meaning": "underground train",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1426250",
+      "kana": "ひる",
+      "kanji": "昼",
+      "meaning": "noon, daytime",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1434180",
+      "kana": "ひくい",
+      "kanji": "低い",
+      "meaning": "short,low",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1444680",
+      "kana": "わたる",
+      "kanji": "渡る",
+      "meaning": "to go across",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1456360",
+      "kana": "よむ",
+      "kanji": "読む",
+      "meaning": "to read",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1463520",
+      "kana": "にく",
+      "kanji": "肉",
+      "meaning": "meat",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1473740",
+      "kana": "かう",
+      "kanji": "買う",
+      "meaning": "to buy",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1479890",
+      "kana": "はんぶん",
+      "kanji": "半分",
+      "meaning": "half minute",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1488000",
+      "kana": "ひゃく",
+      "kanji": "百",
+      "meaning": "hundred",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1500940",
+      "kana": "ふく",
+      "kanji": "服",
+      "meaning": "clothes",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1512610",
+      "kana": "べんり",
+      "kanji": "便利",
+      "meaning": "useful, convenient",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1520670",
+      "kana": "きた",
+      "kanji": "北",
+      "meaning": "North",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1524730",
+      "kana": "まいばん",
+      "kanji": "毎晩",
+      "meaning": "every night",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1534520",
+      "kana": "き",
+      "kanji": "木",
+      "meaning": "tree, wood",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1542430",
+      "kana": "ゆうびんきょく",
+      "kanji": "郵便局",
+      "meaning": "post office",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1547900",
+      "kana": "らいげつ",
+      "kanji": "来月",
+      "meaning": "next month",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1554370",
+      "kana": "すずしい",
+      "kanji": "涼しい",
+      "meaning": "Refreshing",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1562350",
+      "kana": "はなす",
+      "kanji": "話す",
+      "meaning": "to speak",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1577140",
+      "kana": "どこ",
+      "kanji": null,
+      "meaning": "where",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1579110",
+      "kana": "きょう",
+      "kanji": "今日",
+      "meaning": "Today",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1580600",
+      "kana": "まっすぐ",
+      "kanji": null,
+      "meaning": "straight ahead,direct",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1583090",
+      "kana": "はち",
+      "kanji": "八",
+      "meaning": "eight",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1584800",
+      "kana": "もん",
+      "kanji": "門",
+      "meaning": "gate",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1587040",
+      "kana": "いう",
+      "kanji": "言う",
+      "meaning": "to say",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1591900",
+      "kana": "きれい",
+      "kanji": null,
+      "meaning": "pretty, clean",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1598550",
+      "kana": "でかける",
+      "kanji": "出かける",
+      "meaning": "to go out",
+      "level": "N5"
+    },
+    {
+      "sourceId": "1603990",
+      "kana": "まち",
+      "kanji": "町",
+      "meaning": "town,city",
+      "level": "N5"
+    },
+    {
+      "sourceId": "2005860",
+      "kana": "もういちど",
+      "kanji": "もう一度",
+      "meaning": "again",
+      "level": "N5"
+    },
+    {
+      "sourceId": "2261500",
+      "kana": "おばさん",
+      "kanji": "伯母さん",
+      "meaning": "Aunt",
+      "level": "N5"
+    },
+    {
+      "sourceId": "2847612",
+      "kana": "あれ",
+      "kanji": null,
+      "meaning": "that",
+      "level": "N5"
+    }
+  ]
+}

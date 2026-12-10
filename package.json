@@ -12,6 +12,8 @@
     "dev": "pnpm build:contracts && concurrently -k -n api,client -c blue,magenta \"pnpm --filter @sensai/api dev\" \"pnpm --filter @sensai/client dev\"",
     "dev:api": "pnpm build:contracts && pnpm --filter @sensai/api dev",
     "dev:client": "pnpm build:contracts && pnpm --filter @sensai/client dev",
+    "data:import:n5": "pnpm --filter @sensai/api data:import:n5",
+    "data:import:n5:dry-run": "pnpm --filter @sensai/api data:import:n5:dry-run",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "lint": "eslint . --max-warnings=0",
