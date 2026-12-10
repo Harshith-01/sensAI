@@ -86,9 +86,22 @@ export type VocabularyItem = z.infer<typeof vocabularyItemSchema>;
 export const vocabularyListResponseSchema = z.object({
   items: z.array(vocabularyItemSchema),
   total: z.number().int().nonnegative(),
+  attribution: z.object({
+    name: z.string().min(1),
+    url: z.url(),
+    licence: z.literal('CC BY-SA 4.0'),
+    labelBasis: z.literal('waller-unofficial'),
+  }),
 });
 
 export type VocabularyListResponse = z.infer<typeof vocabularyListResponseSchema>;
+
+export const vocabularyQuerySchema = z.object({
+  level: z.literal('N5').default('N5'),
+  limit: z.coerce.number().int().min(1).max(100).default(25),
+});
+
+export type VocabularyQuery = z.infer<typeof vocabularyQuerySchema>;
 
 export function parseAppConfig(value: unknown): AppConfig {
   return appConfigSchema.parse(value);

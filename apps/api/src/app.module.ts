@@ -6,6 +6,7 @@ import { LoggerModule } from 'nestjs-pino';
 import { type ApiConfig, validateApiConfig } from './config/api-config.js';
 import { RequestIdMiddleware } from './common/request-id.middleware.js';
 import { AuthModule } from './auth/auth.module.js';
+import { ContentModule } from './content/content.module.js';
 import { HealthModule } from './health/health.module.js';
 
 @Module({
@@ -29,6 +30,7 @@ import { HealthModule } from './health/health.module.js';
       }),
     }),
     AuthModule,
+    ContentModule,
     HealthModule,
   ],
 })
